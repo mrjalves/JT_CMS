@@ -1,4 +1,4 @@
-﻿@page "/{**Route:nonfile}"
+@page "/{**Route:nonfile}"
 
 @if (ViewState.Type == ViewStateType.PageEdit)
 {
@@ -38,7 +38,7 @@ else
         {
             @RenderDynamicContent(ViewState.Layout?.Head ?? string.Empty)
         }
-        <link rel="stylesheet" href="/_content/JT_CMS.Web.UI/css/sitebuilder-default.min.css">
+        <link rel="stylesheet" href="/_content/JT_CMS.Web.UI/css/sitebuilder-default.min.css?v=20261128">
     </HeadContent>
     @if (!ViewState.Page.Locked && ViewState.Page.HasAdminAccess)
     {

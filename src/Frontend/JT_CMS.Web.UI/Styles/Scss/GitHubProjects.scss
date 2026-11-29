@@ -23,6 +23,9 @@
     --projects-radius: 20px;
 
     color: var(--projects-text);
+    background: var(--projects-bg);
+    padding: clamp(16px, 3vw, 32px);
+    border-radius: 28px;
 
     font-family:
         "Segoe UI",
@@ -206,7 +209,7 @@
 }
 
 
-.github-projects-page .projects-hero h1 {
+.github-projects-page .github-projects-hero h1 {
 
     margin:
         20px 0
@@ -230,7 +233,7 @@
 }
 
 
-.github-projects-page .projects-hero h1 span {
+.github-projects-page .github-projects-hero h1 span {
 
     display: block;
 
@@ -251,7 +254,7 @@
 }
 
 
-.github-projects-page .projects-hero p {
+.github-projects-page .github-projects-hero p {
 
     max-width: 680px;
 
@@ -1435,7 +1438,7 @@
     }
 
     .github-projects-page
-    .projects-hero h1 {
+    .github-projects-hero h1 {
 
         font-size: 2.35rem;
 
