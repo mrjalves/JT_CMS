@@ -1456,3 +1456,62 @@
     }
 
 }
+
+/* =========================================================
+   COMPLEMENTOS DOS CARDS DINÂMICOS
+========================================================= */
+
+.github-projects-page .projects-group-heading {
+    grid-column: 1 / -1;
+    margin: 25px 0 4px;
+}
+
+.github-projects-page .projects-group-heading h3 {
+    margin: 0 0 7px;
+    color: var(--projects-text);
+    font-size: 1.35rem;
+    font-weight: 750;
+}
+
+.github-projects-page .projects-group-heading p {
+    margin: 0;
+    color: var(--projects-muted);
+    font-size: .84rem;
+}
+
+.github-projects-page .project-featured-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    color: #e7cb83;
+    font-size: .72rem;
+    font-weight: 750;
+}
+
+.github-projects-page .project-category-label {
+    margin: -5px 0 12px;
+    color: var(--projects-primary-light);
+    font-size: .74rem;
+    font-weight: 650;
+}
+
+.github-projects-page .projects-empty {
+    grid-column: 1 / -1;
+    padding: 45px 20px;
+    border: 1px solid var(--projects-border);
+    border-radius: 16px;
+    color: var(--projects-muted);
+    text-align: center;
+}
+
+.github-projects-page .projects-empty i {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--projects-primary-light);
+    font-size: 2rem;
+}
+
+.github-projects-page .projects-empty p {
+    margin: 0;
+}
